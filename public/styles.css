@@ -1446,3 +1446,24 @@ footer::before {
 }
 
 /* End Authentication Styles */ 
+/* Sample image button */
+.sample-btn {
+    position: relative;
+    z-index: 1;
+    display: block;
+    margin: 0.75rem auto 0;
+    background: none;
+    border: none;
+    color: inherit;
+    text-decoration: underline;
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+    opacity: 0.85;
+}
+.sample-btn:hover { opacity: 1; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 2px solid #4a90e2;
+    outline-offset: 2px;
+}
+.enhance-btn[disabled] { opacity: 0.6; cursor: wait; }
